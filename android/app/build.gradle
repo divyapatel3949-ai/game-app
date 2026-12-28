@@ -1,4 +1,4 @@
-apply plugin: 'com.android.application'
+ly plugin: 'com.android.application'
 
 android {
     namespace = "com.linebreaker.arcade"
